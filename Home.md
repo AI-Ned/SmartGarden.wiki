@@ -1,1 +1,4 @@
 Welcome to the SmartGarden wiki!
+
+[Database Actions](https://github.com/AI-Ned/SmartGarden/wiki/DatabaseActions-Class)
+
